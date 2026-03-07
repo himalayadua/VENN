@@ -57,6 +57,18 @@ Venn's Insight Engine watches those signals across all your papers — clusterin
 
 ![Insights](extras/Venn_Insights.gif)
 
+
+#### Insights in action:
+![Insights](extras/Venn_Insights1.png)
+
+#### Generation Complete
+Ideas and Insights are clustered by groups and topics, each assigned to a column:
+![Insights](extras/Venn_Insights_generate.png)
+
+#### Presentation view
+Read insights and ideas synthesized in presentation mode:
+![Insights](extras/Venn_Insights_synthesis.png)
+
 ---
 
 ## High-Level Architecture
