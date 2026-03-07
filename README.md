@@ -49,6 +49,14 @@ Group papers into thematic collections. Shelves give you a flexible layer of org
 
 ![Venn Shelf](extras/Venn_shelf.png)
 
+
+### ⭐ Insights
+
+Highlights are intent signals. When someone highlights something, they're saying "this matters to me" in a way that's much stronger than just reading it. That's gold. Most tools ignore this signal entirely.
+Venn's Insight Engine watches those signals across all your papers — clustering themes, detecting contradictions between papers, surfacing questions you didn't know you were asking, and inferring your research direction from your reading patterns. It's not a search tool. It's a thinking partner that turns your highlights into ideas you haven't had yet.
+
+![Insights](extras/Venn_Insights.gif)
+
 ---
 
 ## High-Level Architecture
